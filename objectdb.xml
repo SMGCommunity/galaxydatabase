@@ -1,4 +1,4 @@
-<database timestamp="1797268221">
+<database timestamp="1797269677">
 	<categories>
 		<category id="0">Stage Parts</category>
 		<category id="1">Level Features</category>
@@ -17156,7 +17156,7 @@ The large and tall stone spire that is visited in the first mission.
 The small starting platform found right before the actual Lava Spire.
 
 -- CLASS NOTES --
-A generic map object with a model and optional collision. It also supports BTK, BRK, BPK and BTP animations, but not BCK or BVA. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.</notes>
+A generic map object with a model and optional collision. It also supports BTK, BRK, BPK and BTP animations, but not BCK or BVA. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The latter three also use a projection map matrix.</notes>
 		<files />
 		<field id="0" type="float" name="Useless" notes="Read but never used for anything." values="" />
 	</object>
@@ -17246,7 +17246,7 @@ A geyser object that will emit steam periodically. This steam will burn the play
 A small generic rock platform used throughout the level.
 
 -- CLASS NOTES --
-A generic map object with a model and optional collision. It also supports BTK, BRK, BPK and BTP animations, but not BCK or BVA. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.</notes>
+A generic map object with a model and optional collision. It also supports BTK, BRK, BPK and BTP animations, but not BCK or BVA. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The latter three also use a projection map matrix.</notes>
 		<files />
 		<field id="0" type="float" name="Useless" notes="Read but never used for anything." values="" />
 	</object>
@@ -17259,7 +17259,7 @@ A generic map object with a model and optional collision. It also supports BTK, 
 A medium generic rock platform used throughout the level.
 
 -- CLASS NOTES --
-A generic map object with a model and optional collision. It also supports BTK, BRK, BPK and BTP animations, but not BCK or BVA. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.</notes>
+A generic map object with a model and optional collision. It also supports BTK, BRK, BPK and BTP animations, but not BCK or BVA. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The latter three also use a projection map matrix.</notes>
 		<files />
 		<field id="0" type="float" name="Useless" notes="Read but never used for anything." values="" />
 	</object>
@@ -17272,7 +17272,7 @@ A generic map object with a model and optional collision. It also supports BTK, 
 A large generic rock platform used throughout the level.
 
 -- CLASS NOTES --
-A generic map object with a model and optional collision. It also supports BTK, BRK, BPK and BTP animations, but not BCK or BVA. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.</notes>
+A generic map object with a model and optional collision. It also supports BTK, BRK, BPK and BTP animations, but not BCK or BVA. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The latter three also use a projection map matrix.</notes>
 		<files />
 		<field id="0" type="float" name="Useless" notes="Read but never used for anything." values="" />
 	</object>
