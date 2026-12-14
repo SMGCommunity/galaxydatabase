@@ -1,4 +1,4 @@
-<database timestamp="1795620573">
+<database timestamp="1797267599">
 	<categories>
 		<category id="0">Stage Parts</category>
 		<category id="1">Level Features</category>
@@ -17156,8 +17156,9 @@ The large and tall stone spire that is visited in the first mission.
 The small starting platform found right before the actual Lava Spire.
 
 -- CLASS NOTES --
-</notes>
+A generic map object with a model and optional collision. It also supports BCK, BTK, BTP, BRK and BVA animations. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.</notes>
 		<files />
+		<field id="0" type="float" name="Useless" notes="Read but never used for anything." values="" />
 	</object>
 	<object id="LavaSnowBallConveyPlanet">
 		<name>Freezy Flake -- Lava Planet</name>
@@ -17245,8 +17246,9 @@ A geyser object that will emit steam periodically. This steam will burn the play
 A small generic rock platform used throughout the level.
 
 -- CLASS NOTES --
-</notes>
+A generic map object with a model and optional collision. It also supports BCK, BTK, BTP, BRK and BVA animations. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.</notes>
 		<files />
+		<field id="0" type="float" name="Useless" notes="Read but never used for anything." values="" />
 	</object>
 	<object id="LavaStepB">
 		<name>Melty Molten -- Medium Generic Platform</name>
@@ -17257,8 +17259,9 @@ A small generic rock platform used throughout the level.
 A medium generic rock platform used throughout the level.
 
 -- CLASS NOTES --
-</notes>
+A generic map object with a model and optional collision. It also supports BCK, BTK, BTP, BRK and BVA animations. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.</notes>
 		<files />
+		<field id="0" type="float" name="Useless" notes="Read but never used for anything." values="" />
 	</object>
 	<object id="LavaStepC">
 		<name>Melty Molten -- Large Generic Platform</name>
@@ -17269,8 +17272,9 @@ A medium generic rock platform used throughout the level.
 A large generic rock platform used throughout the level.
 
 -- CLASS NOTES --
-</notes>
+A generic map object with a model and optional collision. It also supports BCK, BTK, BTP, BRK and BVA animations. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.</notes>
 		<files />
+		<field id="0" type="float" name="Useless" notes="Read but never used for anything." values="" />
 	</object>
 	<object id="LavaStrangeRock">
 		<name>Melty Molten -- Small Stalagmite</name>

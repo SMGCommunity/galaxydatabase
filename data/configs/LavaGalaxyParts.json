@@ -1,8 +1,18 @@
 {
     "InternalName": "LavaGalaxyParts",
     "Name": "LavaGalaxyParts",
-    "Notes": "",
+    "Notes": "A generic map object with a model and optional collision. It also supports BCK, BTK, BTP, BRK and BVA animations. Animations must have the same name as the model in order to be played. If the object is called LavaNonFloatingStepA, LavaStepA, LavaStepB or LavaStepC, it may use optional Low and Middle models. The former three also use a projection map matrix.",
     "Games": 1,
-    "Progress": 0,
-    "Parameters": {}
+    "Progress": 1,
+    "Parameters": {
+        "Obj_arg0": {
+            "Name": "Useless",
+            "Type": "Float",
+            "Games": 1,
+            "Needed": false,
+            "Description": "Read but never used for anything.",
+            "Values": [],
+            "Exclusives": []
+        }
+    }
 }
