@@ -1,4 +1,4 @@
-<database timestamp="1797551950">
+<database timestamp="1797727730">
 	<categories>
 		<category id="0">Stage Parts</category>
 		<category id="1">Level Features</category>
@@ -19647,7 +19647,7 @@ A collectable item that turns the player into a Spring character. This power-up 
 An Ice Flower that transforms the player into an Ice character.
 
 -- CLASS NOTES --
-A collectable item that turns the player into an Ice character. This temporary power-up state lasts for 20 seconds, and allows the player to create ice platforms while touching water surface. It may appear inside of a rotating crystal, which can be destroyed by a spin attack, ground pound, or koopa shell.</notes>
+A collectable item that turns the player into an Ice character. This temporary power-up state lasts for 20 seconds, and allows the player to create ice platforms while touching water surface. These ice platforms can be destroyed by various objects, such as Chomps or the icy obstacles from Beach Bowl's secret star. It may appear inside of a rotating crystal, which can be destroyed by a spin attack, ground pound, or koopa shell.</notes>
 		<files />
 		<field id="0" type="int" name="Appearance Type" notes="Specifies how the item appears after SW_APPEAR gets activated." values="-1 = Appears in place, 1 = Appears above and falls down" />
 		<field id="1" type="int" name="Binder Type" notes="Enables or disables collision binding." values="-1 = Deactivated, 1 = Activated" />

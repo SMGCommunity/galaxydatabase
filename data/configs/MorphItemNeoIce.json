@@ -1,7 +1,7 @@
 {
     "InternalName": "MorphItemNeoIce",
     "Name": "MorphItemNeoIce",
-    "Notes": "A collectable item that turns the player into an Ice character. This temporary power-up state lasts for 20 seconds, and allows the player to create ice platforms while touching water surface. It may appear inside of a rotating crystal, which can be destroyed by a spin attack, ground pound, or koopa shell.",
+    "Notes": "A collectable item that turns the player into an Ice character. This temporary power-up state lasts for 20 seconds, and allows the player to create ice platforms while touching water surface. These ice platforms can be destroyed by various objects, such as Chomps or the icy obstacles from Beach Bowl's secret star. It may appear inside of a rotating crystal, which can be destroyed by a spin attack, ground pound, or koopa shell.",
     "Games": 1,
     "Progress": 2,
     "Parameters": {
