@@ -1,4 +1,4 @@
-<database timestamp="1797727730">
+<database timestamp="1797895369">
 	<categories>
 		<category id="0">Stage Parts</category>
 		<category id="1">Level Features</category>
@@ -6209,7 +6209,7 @@ An area that activates its SW_A switch if the player has spent the total request
 A set of tall bushes.
 
 -- CLASS NOTES --
-A group of decorative plants that can appear in many shapes. In SMG2, some objects of this class use ShapeModelNo to derive the proper model to be loaded. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
+A group of decorative plants that can appear in many shapes. In SMG2, PlantA, PlantB, PlantC, and PlantD use ShapeModelNo to derive the proper model to be loaded, with the arc format being Plant0X.arc. More plants can be easily added. PlantB's 1, 2 and 4-8 slots, PlantC's 2-8 slots, and PlantD's 0 and 3-8 slots are unused and custom ones may be used in those slots. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
 		<files />
 		<field id="0" type="int" name="Number of Plants" notes="The number of plants to be placed. Default is 7." values="" />
 		<field id="1" type="int" name="Number of Items" notes="The number of items to be spawned. Default is 0." values="" />
@@ -9266,7 +9266,7 @@ A special planet with a model and collision that activates a switch after execut
 A group of decorative blue flowers.
 
 -- CLASS NOTES --
-A group of decorative plants that can appear in many shapes. In SMG2, some objects of this class use ShapeModelNo to derive the proper model to be loaded. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
+A group of decorative plants that can appear in many shapes. In SMG2, PlantA, PlantB, PlantC, and PlantD use ShapeModelNo to derive the proper model to be loaded, with the arc format being Plant0X.arc. More plants can be easily added. PlantB's 1, 2 and 4-8 slots, PlantC's 2-8 slots, and PlantD's 0 and 3-8 slots are unused and custom ones may be used in those slots. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
 		<files />
 		<field id="0" type="int" name="Number of Plants" notes="The number of plants to be placed. Default is 7." values="" />
 		<field id="1" type="int" name="Number of Items" notes="The number of items to be spawned. Default is 0." values="" />
@@ -9285,7 +9285,7 @@ A group of decorative plants that can appear in many shapes. In SMG2, some objec
 A group of decorative yellow flowers.
 
 -- CLASS NOTES --
-A group of decorative plants that can appear in many shapes. In SMG2, some objects of this class use ShapeModelNo to derive the proper model to be loaded. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
+A group of decorative plants that can appear in many shapes. In SMG2, PlantA, PlantB, PlantC, and PlantD use ShapeModelNo to derive the proper model to be loaded, with the arc format being Plant0X.arc. More plants can be easily added. PlantB's 1, 2 and 4-8 slots, PlantC's 2-8 slots, and PlantD's 0 and 3-8 slots are unused and custom ones may be used in those slots. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
 		<files />
 		<field id="0" type="int" name="Number of Plants" notes="The number of plants to be placed. Default is 7." values="" />
 		<field id="1" type="int" name="Number of Items" notes="The number of items to be spawned. Default is 0." values="" />
@@ -21765,7 +21765,7 @@ A more advanced flower spawner which uses ShapeModelNo for all the different pla
 8 Tall Bush
 
 -- CLASS NOTES --
-A group of decorative plants that can appear in many shapes. In SMG2, some objects of this class use ShapeModelNo to derive the proper model to be loaded. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
+A group of decorative plants that can appear in many shapes. In SMG2, PlantA, PlantB, PlantC, and PlantD use ShapeModelNo to derive the proper model to be loaded, with the arc format being Plant0X.arc. More plants can be easily added. PlantB's 1, 2 and 4-8 slots, PlantC's 2-8 slots, and PlantD's 0 and 3-8 slots are unused and custom ones may be used in those slots. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
 		<files />
 		<field id="0" type="int" name="Number of Plants" notes="The number of plants to be placed. Default is 7." values="" />
 		<field id="1" type="int" name="Number of Items" notes="The number of items to be spawned. Default is 0." values="" />
@@ -21789,7 +21789,7 @@ A more advanced flower spawner which uses ShapeModelNo for all the different pla
 3 Lily of the Valley
 
 -- CLASS NOTES --
-A group of decorative plants that can appear in many shapes. In SMG2, some objects of this class use ShapeModelNo to derive the proper model to be loaded. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
+A group of decorative plants that can appear in many shapes. In SMG2, PlantA, PlantB, PlantC, and PlantD use ShapeModelNo to derive the proper model to be loaded, with the arc format being Plant0X.arc. More plants can be easily added. PlantB's 1, 2 and 4-8 slots, PlantC's 2-8 slots, and PlantD's 0 and 3-8 slots are unused and custom ones may be used in those slots. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
 		<files />
 		<field id="0" type="int" name="Number of Plants" notes="The number of plants to be placed. Default is 7." values="" />
 		<field id="1" type="int" name="Number of Items" notes="The number of items to be spawned. Default is 0." values="" />
@@ -21813,7 +21813,7 @@ A more advanced flower spawner which uses ShapeModelNo for all the different pla
 - 2 White
 
 -- CLASS NOTES --
-A group of decorative plants that can appear in many shapes. In SMG2, some objects of this class use ShapeModelNo to derive the proper model to be loaded. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
+A group of decorative plants that can appear in many shapes. In SMG2, PlantA, PlantB, PlantC, and PlantD use ShapeModelNo to derive the proper model to be loaded, with the arc format being Plant0X.arc. More plants can be easily added. PlantB's 1, 2 and 4-8 slots, PlantC's 2-8 slots, and PlantD's 0 and 3-8 slots are unused and custom ones may be used in those slots. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
 		<files />
 		<field id="0" type="int" name="Number of Plants" notes="The number of plants to be placed. Default is 7." values="" />
 		<field id="1" type="int" name="Number of Items" notes="The number of items to be spawned. Default is 0." values="" />
@@ -21838,7 +21838,7 @@ A more advanced flower spawner which uses ShapeModelNo for all the different pla
 2 Sunflower
 
 -- CLASS NOTES --
-A group of decorative plants that can appear in many shapes. In SMG2, some objects of this class use ShapeModelNo to derive the proper model to be loaded. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
+A group of decorative plants that can appear in many shapes. In SMG2, PlantA, PlantB, PlantC, and PlantD use ShapeModelNo to derive the proper model to be loaded, with the arc format being Plant0X.arc. More plants can be easily added. PlantB's 1, 2 and 4-8 slots, PlantC's 2-8 slots, and PlantD's 0 and 3-8 slots are unused and custom ones may be used in those slots. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.</notes>
 		<files />
 		<field id="0" type="int" name="Number of Plants" notes="The number of plants to be placed. Default is 7." values="" />
 		<field id="1" type="int" name="Number of Items" notes="The number of items to be spawned. Default is 0." values="" />

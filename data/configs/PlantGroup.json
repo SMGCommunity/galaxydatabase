@@ -1,7 +1,7 @@
 {
     "InternalName": "PlantGroup",
     "Name": "PlantGroup",
-    "Notes": "A group of decorative plants that can appear in many shapes. In SMG2, some objects of this class use ShapeModelNo to derive the proper model to be loaded. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.",
+    "Notes": "A group of decorative plants that can appear in many shapes. In SMG2, PlantA, PlantB, PlantC, and PlantD use ShapeModelNo to derive the proper model to be loaded, with the arc format being Plant0X.arc. More plants can be easily added. PlantB's 1, 2 and 4-8 slots, PlantC's 2-8 slots, and PlantD's 0 and 3-8 slots are unused and custom ones may be used in those slots. In SMG2, the X Scale will control how spaced apart the individual plants are. The plants attach to the nearest collision below them. If no collision is available, the individual plant may be placed at the origin of the galaxy.",
     "Games": 3,
     "Progress": 2,
     "Parameters": {
