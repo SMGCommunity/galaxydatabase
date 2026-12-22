@@ -19,7 +19,7 @@
             "Type": "Integer",
             "Games": 3,
             "Needed": false,
-            "Description": "The delay in seconds between the spawns. If non-positive, only one instance will spawn. Default is -1.",
+            "Description": "The delay in seconds between the spawns. If non-positive, only one instance will spawn.",
             "Values": [],
             "Exclusives": []
         },

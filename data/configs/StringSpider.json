@@ -37,7 +37,7 @@
             "Type": "Integer",
             "Games": 1,
             "Needed": false,
-            "Description": "Sets the shadow drop length. Default is -1 which causes it to use a spherical shadow instead.",
+            "Description": "Sets the shadow drop length. Default is 1000. -1 causes it to use a spherical shadow instead.",
             "Values": [],
             "Exclusives": []
         },

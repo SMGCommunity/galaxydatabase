@@ -10,7 +10,7 @@
             "Type": "Integer",
             "Games": 2,
             "Needed": false,
-            "Description": "Delay until it flips for the first time. Default is 0.",
+            "Description": "Delay until it flips for the first time. Default is 0, and any value below -1 will cause the object to never flip.",
             "Values": [],
             "Exclusives": []
         },

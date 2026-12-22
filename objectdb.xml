@@ -1,4 +1,4 @@
-<database timestamp="1797895369">
+<database timestamp="1797901324">
 	<categories>
 		<category id="0">Stage Parts</category>
 		<category id="1">Level Features</category>
@@ -172,9 +172,9 @@ An arrow-shaped switch that rotates once it gets triggered.
 -- CLASS NOTES --
 A rotating switch object that can be activated using Spin Attacks.</notes>
 		<files />
-		<field id="0" type="int" name="Rotation Direction" notes="Specifies the rotation when hit." values="-1 = 180° to right or left, 0 = 90° to left, 1 = 90° to right, 2 = 180° to left, 3 = 180° to right" />
+		<field id="0" type="int" name="Rotation Direction" notes="Specifies the rotation when hit. Values outside of -1 to 3 inclusive result in the switch becoming unusable." values="-1 = 180° to right or left, 0 = 90° to left, 1 = 90° to right, 2 = 180° to left, 3 = 180° to right" />
 		<field id="1" type="bool" name="Activation Mode" notes="If enabled, it cannot be hit again until the SW_A event deactivates again." values="" />
-		<field id="2" type="int" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="2" type="int" name="Shadow Length" notes="Sets the shadow drop length. Default is 1000." values="" />
 	</object>
 	<object id="ArrowSwitchMulti">
 		<name>Multi-Use Arrow Switch</name>
@@ -1786,8 +1786,8 @@ A rotating flower platform that can be stood on using the Bee and Cloud power-up
 -- CLASS NOTES --
 A rotating platform that can be stood on using the Bee power-up. If the player does not have this power-up and touches the platform, it will temporarily disappear.</notes>
 		<files />
-		<field id="0" type="float" name="Rotation Speed" notes="Sets the rotation's speed." values="" />
-		<field id="7" type="float" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="0" type="float" name="Rotation Speed" notes="How fast the object rotates. Negative values result in clockwise rotation. Default is 50." values="" />
+		<field id="7" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 1000." values="" />
 	</object>
 	<object id="BeeJumpBall">
 		<name>Red Honeybloom Berry</name>
@@ -2133,7 +2133,7 @@ An item that grants the player the Invincibility power-up when collected. This t
 		<field id="4" type="int" name="Shadow Type" notes="Specifies the shadow properties." values="-1 = Calculate shadow with gravity direction once, 0 = Use no shadow, 1 = Calculate shadow, 2 = Calculate shadow with gravity direction, 3 = Calculate shadow once" />
 		<field id="5" type="int" name="Appearance Camera Type" notes="Specifies whether it should use the appearance camera or not." values="-1 = Don't use camera for appearance, 1 = Use appearance camera" />
 		<field id="6" type="int" name="Rotation Type" notes="How it rotates. Requires Obj_arg0 set to 1." values="-1 = Does not rotate, 1 = Rotates after appearing, 2 = Rotates after appearing, 4 = Rotates when it escapes" />
-		<field id="7" type="int" name="Shadow Length / Clipping Radius" notes="Sets the shadow drop length. Also sets the clipping radius if Obj_arg3 is set to 1." values="" />
+		<field id="7" type="int" name="Shadow Length / Clipping Radius" notes="Sets the shadow drop length. Default is 2000. Also sets the clipping radius if Obj_arg3 is set to 1." values="" />
 	</object>
 	<object id="BenefitItemLifeUp">
 		<name>Life Mushroom</name>
@@ -2153,7 +2153,7 @@ An item that increases the player's health to 6 when collected. When placed on i
 		<field id="4" type="int" name="Shadow Type" notes="Specifies the shadow properties." values="-1 = Calculate shadow with gravity direction once, 0 = Use no shadow, 1 = Calculate shadow, 2 = Calculate shadow with gravity direction, 3 = Calculate shadow once" />
 		<field id="5" type="int" name="Appearance Camera Type" notes="Specifies whether it should use the appearance camera or not." values="-1 = Don't use camera for appearance, 1 = Use appearance camera" />
 		<field id="6" type="int" name="Rotation Type" notes="How it rotates. Requires Obj_arg0 set to 1." values="-1 = Does not rotate, 1 = Rotates after appearing, 2 = Rotates after appearing, 4 = Rotates when it escapes" />
-		<field id="7" type="int" name="Shadow Length / Clipping Radius" notes="Sets the shadow drop length. Also sets the clipping radius if Obj_arg3 is set to 1." values="" />
+		<field id="7" type="int" name="Shadow Length / Clipping Radius" notes="Sets the shadow drop length. Default is 2000. Also sets the clipping radius if Obj_arg3 is set to 1." values="" />
 	</object>
 	<object id="BenefitItemOneUp">
 		<name>1-Up Mushroom</name>
@@ -2173,7 +2173,7 @@ An item that grants the player an extra life when collected.</notes>
 		<field id="4" type="int" name="Shadow Type" notes="Specifies the shadow properties." values="-1 = Calculate shadow with gravity direction once, 0 = Use no shadow, 1 = Calculate shadow, 2 = Calculate shadow with gravity direction, 3 = Calculate shadow once" />
 		<field id="5" type="int" name="Appearance Camera Type" notes="Specifies whether it should use the appearance camera or not." values="-1 = Don't use camera for appearance, 1 = Use appearance camera" />
 		<field id="6" type="int" name="Rotation Type" notes="How it rotates. Requires Obj_arg0 set to 1." values="-1 = Does not rotate, 1 = Rotates after appearing, 2 = Rotates after appearing, 4 = Rotates when it escapes" />
-		<field id="7" type="int" name="Shadow Length / Clipping Radius" notes="Sets the shadow drop length. Also sets the clipping radius if Obj_arg3 is set to 1." values="" />
+		<field id="7" type="int" name="Shadow Length / Clipping Radius" notes="Sets the shadow drop length. Default is 2000. Also sets the clipping radius if Obj_arg3 is set to 1." values="" />
 	</object>
 	<object id="BeyondBlueAir">
 		<name>Flipsville Blue Cloudy Atmosphere</name>
@@ -5251,7 +5251,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="CloudAcrossValleyCliffPlanet">
 		<name>Fluffy Bluff -- Wall Jump Planet</name>
@@ -5565,7 +5565,7 @@ A ? Block used in SMG2's intro level. It drops exactly one Coin when hit.
 A ? Block that spawns items when hit. SplashCoinBlock and TimerCoinBlock spawn Coins, SplashPieceBlock and TimerPieceBlock spawn Star Bits, CoinBlock2D spawns a single Coin and ItemBlockSwitch does not spawn any items, but it activates SW_DEAD. The "Splash" blocks drop the items immediately when hit. The "Timer" blocks award the player one item each time it's hit. However, these variants will automatically disappear after a timer runs out.</notes>
 		<files />
 		<field id="2" type="int" name="Shadow Calculation" notes="Specifies how to calculate the shadow." values="-1 = Calculate shadow once, 1 = Always calculate shadow" />
-		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 0 for CoinBlock2D, 1000 for any other instance." values="" />
 	</object>
 	<object id="CoinBox">
 		<name>Invisible Coin Spot</name>
@@ -5629,7 +5629,7 @@ Rewards the player a 1-Up when all grouped Coins have been collected.
 -- CLASS NOTES --
 Creates a set of Coins that will appear once this object's SW_APPEAR gets triggered. These Coins will only be collectable for the specified period of time or indefinitely (Obj_arg0). If the player collects all linked Coins in time, they will be rewarded with a 1-Up. The actual Coin objects need to be linked to this object; compatible objects are CircleCoinGroup and RailCoin.</notes>
 		<files />
-		<field id="1" type="int" name="Timer" notes="Specifies the timer during which the Coins will be visible. Coins will appear indefinitely if set to -1. Default is -1." values="" />
+		<field id="1" type="int" name="Timer" notes="Specifies the timer during which the Coins will be visible. Coins will appear indefinitely if set to a negative number." values="" />
 	</object>
 	<object id="CoinReplica">
 		<name>Deactivated Coin</name>
@@ -5848,7 +5848,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="ConstructionLight">
 		<name>Construction Light</name>
@@ -6852,7 +6852,7 @@ An area that kills the player and several other objects when entered.
 -- CLASS NOTES --
 An area that can kill the player and compatible objects when entered.</notes>
 		<files />
-		<field id="0" type="int" name="Enemy Kill Type" notes="Specifies what objects this area affects. Default is 0." values="0: = Kill player and compatible objects, 1: = Kill compatible objects except player" />
+		<field id="0" type="int" name="Enemy Kill Type" notes="Specifies what objects this area affects. Default is 0." values="0 = Kill player and compatible objects, 1 = Kill compatible objects except player" />
 	</object>
 	<object id="DeathCube">
 		<name>Death Area [Cube]</name>
@@ -6865,7 +6865,7 @@ An area that kills the player and several other objects when entered.
 -- CLASS NOTES --
 An area that can kill the player and compatible objects when entered.</notes>
 		<files />
-		<field id="0" type="int" name="Enemy Kill Type" notes="Specifies what objects this area affects. Default is 0." values="0: = Kill player and compatible objects, 1: = Kill compatible objects except player" />
+		<field id="0" type="int" name="Enemy Kill Type" notes="Specifies what objects this area affects. Default is 0." values="0 = Kill player and compatible objects, 1 = Kill compatible objects except player" />
 	</object>
 	<object id="DeathCylinder">
 		<name>Death Area [Cylinder]</name>
@@ -6878,7 +6878,7 @@ An area that kills the player and several other objects when entered.
 -- CLASS NOTES --
 An area that can kill the player and compatible objects when entered.</notes>
 		<files />
-		<field id="0" type="int" name="Enemy Kill Type" notes="Specifies what objects this area affects. Default is 0." values="0: = Kill player and compatible objects, 1: = Kill compatible objects except player" />
+		<field id="0" type="int" name="Enemy Kill Type" notes="Specifies what objects this area affects. Default is 0." values="0 = Kill player and compatible objects, 1 = Kill compatible objects except player" />
 	</object>
 	<object id="DeathPromenade2DPlanet">
 		<name>Boo's Boneyard -- Main Planet</name>
@@ -7039,7 +7039,7 @@ An area that kills the player and several other objects when entered.
 -- CLASS NOTES --
 An area that can kill the player and compatible objects when entered.</notes>
 		<files />
-		<field id="0" type="int" name="Enemy Kill Type" notes="Specifies what objects this area affects. Default is 0." values="0: = Kill player and compatible objects, 1: = Kill compatible objects except player" />
+		<field id="0" type="int" name="Enemy Kill Type" notes="Specifies what objects this area affects. Default is 0." values="0 = Kill player and compatible objects, 1 = Kill compatible objects except player" />
 	</object>
 	<object id="DecorationBigCloud">
 		<name>Fluffy Bluff -- Background Cloud</name>
@@ -7973,11 +7973,11 @@ The iconic pipe used to warp the player from one place to another.
 -- CLASS NOTES --
 A Warp Pipe that can transport the player to another Warp Pipe instance. However, it also supports various other modes that differ depending on the game. In SMG2, some of these modes are unrelated to transportation. Warp Pipes that are placed in WhiteSnowGalaxy have a hard-coded clipping range of 1000. DemoSimpleCast will be enabled for the stream model if the object has a proper cutscene setup.</notes>
 		<files />
-		<field id="0" type="float" name="Horizontal Exit Force" notes="The force to push the player forwards when exiting the pipe. Default 5." values="" />
-		<field id="1" type="float" name="Vertical Exit Force" notes="The force to push the player upwards when exiting the pipe. Default 25." values="" />
+		<field id="0" type="float" name="Horizontal Exit Force" notes="The force to push the player forwards when exiting the pipe. Default is 5." values="" />
+		<field id="1" type="float" name="Vertical Exit Force" notes="The force to push the player upwards when exiting the pipe. Default is 25." values="" />
 		<field id="2" type="int" name="Behavior" notes="The pipe's behavior after being entered. In SMG1, the EarthenPipeS collision binder cuts 200 units off the bottom of the pipe." values="-1 = Entrance and exit, 1 = Exit only, 2 = Hidden until first exited, 3 = Entrance and exit with EarthenPipeS binder (SMG1) / Eject without warping (SMG2), 4 = Eject without warping and spawns Coins (SMG2 Only), 5 = Eject without warping and spawns Star Bits (SMG2 Only)" />
 		<field id="3" type="int" name="Connection ID" notes="Set two pipes to have the same number to link them together." values="" />
-		<field id="4" type="int" name="Music Change" notes="Column ID in StageBgmInfo to change once the pipe is left." values="0: = Use music for current scenario from ScenarioBgmInfo." />
+		<field id="4" type="int" name="Music Change" notes="Column ID in StageBgmInfo to change once the pipe is left." values="0 = Use music for current scenario from ScenarioBgmInfo." />
 		<field id="5" type="int" name="Music State" notes="The state of the music that plays after exiting the pipe." values="" />
 		<field id="6" type="bool" name="Ignore Gravity?" notes="If enabled, the rotation of the pipe will not be affected by gravity." values="" />
 		<field id="7" type="int" name="Color Frame" notes="The animation frame to use as the pipe's color." values="-1 = Green, 1 = Orange" />
@@ -7993,11 +7993,11 @@ A Warp Pipe with a vortex that sucks in the player if they are nearby.
 -- CLASS NOTES --
 A Warp Pipe that can transport the player to another Warp Pipe instance. However, it also supports various other modes that differ depending on the game. In SMG2, some of these modes are unrelated to transportation. Warp Pipes that are placed in WhiteSnowGalaxy have a hard-coded clipping range of 1000. DemoSimpleCast will be enabled for the stream model if the object has a proper cutscene setup.</notes>
 		<files />
-		<field id="0" type="float" name="Horizontal Exit Force" notes="The force to push the player forwards when exiting the pipe. Default 5." values="" />
-		<field id="1" type="float" name="Vertical Exit Force" notes="The force to push the player upwards when exiting the pipe. Default 25." values="" />
+		<field id="0" type="float" name="Horizontal Exit Force" notes="The force to push the player forwards when exiting the pipe. Default is 5." values="" />
+		<field id="1" type="float" name="Vertical Exit Force" notes="The force to push the player upwards when exiting the pipe. Default is 25." values="" />
 		<field id="2" type="int" name="Behavior" notes="The pipe's behavior after being entered. In SMG1, the EarthenPipeS collision binder cuts 200 units off the bottom of the pipe." values="-1 = Entrance and exit, 1 = Exit only, 2 = Hidden until first exited, 3 = Entrance and exit with EarthenPipeS binder (SMG1) / Eject without warping (SMG2), 4 = Eject without warping and spawns Coins (SMG2 Only), 5 = Eject without warping and spawns Star Bits (SMG2 Only)" />
 		<field id="3" type="int" name="Connection ID" notes="Set two pipes to have the same number to link them together." values="" />
-		<field id="4" type="int" name="Music Change" notes="Column ID in StageBgmInfo to change once the pipe is left." values="0: = Use music for current scenario from ScenarioBgmInfo." />
+		<field id="4" type="int" name="Music Change" notes="Column ID in StageBgmInfo to change once the pipe is left." values="0 = Use music for current scenario from ScenarioBgmInfo." />
 		<field id="5" type="int" name="Music State" notes="The state of the music that plays after exiting the pipe." values="" />
 		<field id="6" type="bool" name="Ignore Gravity?" notes="If enabled, the rotation of the pipe will not be affected by gravity." values="" />
 		<field id="7" type="int" name="Color Frame" notes="The animation frame to use as the pipe's color." values="-1 = Green, 1 = Orange" />
@@ -8651,8 +8651,8 @@ A red nozzle that shoots balls of fire.
 A red cannon that periodically shoots fireballs that damage the player and other compatible objects upon contact. It cannot be destroyed through any means. It is also possible to make the fireballs follow the player. Furthermore, the cannon can be set to rotate towards the player.</notes>
 		<files />
 		<field id="0" type="float" name="Cannon Rotation" notes="The rotation of the cannon in degrees. Default is 0." values="" />
-		<field id="1" type="int" name="Wait Time" notes="The time in frames before it starts shooting again. Default is 300." values="" />
-		<field id="2" type="float" name="Ball Speed" notes="The movement speed of an individual fireball. Default is 30." values="" />
+		<field id="1" type="int" name="Wait Time" notes="The time in frames before it starts shooting again. Default is 300, and any value below -1 will cause the object to never shoot." values="" />
+		<field id="2" type="float" name="Ball Speed" notes="The movement speed of an individual fireball. Default is 30, and any value below -1 will cause the fireballs to shoot from the back of the cannon." values="" />
 		<field id="3" type="int" name="Shot Type" notes="Specifies how the object shoots fireballs. Default corresponds to setting it to 0." values="0 = Fixed rotation, 2 = Fireballs follow the player, 3 = Rotate towards the player" />
 		<field id="7" type="bool" name="Disable Collision Destruction?" notes="If set, the fireball won't be destroyed when it collides with collision." values="" />
 	</object>
@@ -9504,7 +9504,7 @@ A gray flipping tile used in Bowser's Lava Lair and Grandmaster Galaxy.
 -- CLASS NOTES --
 A gray tile that flips periodically. If the player stands on it while it flips around, the player will be flung off of it. It usually moves on a path, but it can remain at a fixed position as well. It cannot be destroyed through any means.</notes>
 		<files />
-		<field id="0" type="int" name="First Flipping Delay" notes="Delay until it flips for the first time. Default is 0." values="" />
+		<field id="0" type="int" name="First Flipping Delay" notes="Delay until it flips for the first time. Default is 0, and any value below -1 will cause the object to never flip." values="" />
 		<field id="1" type="float" name="Movement Speed" notes="Path movement rate multiplied by 100. Default is 250." values="" />
 	</object>
 	<object id="FoominLavaCrossPlanet">
@@ -11318,7 +11318,7 @@ A basic object that can be destroyed through various means. Unlike other variant
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="GoroRockCoverCage">
 		<name>Metal Capsule Cage</name>
@@ -13636,7 +13636,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="IcicleRockLight">
 		<name>Stalagmite Sparkles Effect</name>
@@ -13852,7 +13852,7 @@ A ? Block that triggers a switch after being hit.
 A ? Block that spawns items when hit. SplashCoinBlock and TimerCoinBlock spawn Coins, SplashPieceBlock and TimerPieceBlock spawn Star Bits, CoinBlock2D spawns a single Coin and ItemBlockSwitch does not spawn any items, but it activates SW_DEAD. The "Splash" blocks drop the items immediately when hit. The "Timer" blocks award the player one item each time it's hit. However, these variants will automatically disappear after a timer runs out.</notes>
 		<files />
 		<field id="2" type="int" name="Shadow Calculation" notes="Specifies how to calculate the shadow." values="-1 = Calculate shadow once, 1 = Always calculate shadow" />
-		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 0 for CoinBlock2D, 1000 for any other instance." values="" />
 	</object>
 	<object id="ItemBubble">
 		<name>Item Bubble</name>
@@ -15135,7 +15135,7 @@ A basic object that can be destroyed through various means. Unlike other variant
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="KoopaLastBattleSky">
 		<name>Final Bowser Fight Sky</name>
@@ -15417,7 +15417,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="KoopaStatueVomit">
 		<name>Turning Bowser Statue</name>
@@ -24004,7 +24004,7 @@ A spawner for the large rolling boulders with red crystal cores.
 A spawner that creates rolling boulders. The boulders can be destroyed by attacking the red crystal part, however, fireballs don't work. When using the Rock or Rainbow power-ups, the player doesn't have to attack the crystal specifically.</notes>
 		<files />
 		<field id="0" type="float" name="Rolling Speed" notes="The rate at which it rolls. Default is 10." values="" />
-		<field id="1" type="int" name="Spawn Delay" notes="The delay in seconds between the spawns. If non-positive, only one instance will spawn. Default is -1." values="" />
+		<field id="1" type="int" name="Spawn Delay" notes="The delay in seconds between the spawns. If non-positive, only one instance will spawn." values="" />
 		<field id="2" type="bool" name="Break at Last Point?" notes="If set, it will break once it reaches the last path point." values="" />
 		<field id="3" type="int" name="Path Roll Time" notes="The time in frames that it rolls on the path before falling down. Default is 45." values="" />
 		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 1000." values="" />
@@ -24779,7 +24779,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="SandUpDownTowerBreakableWallB">
 		<name>Dusty Dune -- Destroyable Crate B</name>
@@ -24799,7 +24799,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="SandUpDownTowerMoveStepA">
 		<name>Dusty Dune -- Red Moving Brick Block</name>
@@ -25958,7 +25958,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="SnowBlockTicoSearchPlanet">
 		<name>Freezy Flake -- Snow Blocks Planet</name>
@@ -26252,7 +26252,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="SpaceCocoon">
 		<name>Sling Pod</name>
@@ -26611,7 +26611,7 @@ A small star-shaped ring that slings the player upwards or from one place to ano
 A small star-shaped ring that slings the player upwards or from one place to another when using the Spin Attack nearby.</notes>
 		<files />
 		<field id="0" type="int" name="Speed / Flight Time" notes="The speed the sling star slings you at. If a path is assigned, this value is instead used as the time in frames the flight lasts. Default speed is 40, default flight time is 300." values="" />
-		<field id="1" type="float" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="1" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 1000." values="" />
 		<field id="2" type="bool" name="Player Pull Type" notes="Specifies how the player gets pulled into the Launch Star when nearby." values="-1 = Gets pulled into Sling Star, 0 = Doesn't get pulled into Sling Star" />
 		<field id="3" type="int" name="Camera Count" notes="The number of event cameras to be used during the flight." values="" />
 		<field id="4" type="int" name="Appearance Jingle" notes="Specifies how the appearance jingle will be played." values="-1 = Plays appearance jingle, 1 = Doesn't play appearance jingle" />
@@ -26719,7 +26719,7 @@ A ? Block that spawns items when hit. SplashCoinBlock and TimerCoinBlock spawn C
 		<files />
 		<field id="0" type="int" name="Number of Items" notes="How many items will be spawned after hitting the block. Default is 8. Limit is 70 for SplashPieceBlock, Limit is 32 for SplashCoinBlock." values="" />
 		<field id="2" type="int" name="Shadow Calculation" notes="Specifies how to calculate the shadow." values="-1 = Calculate shadow once, 1 = Always calculate shadow" />
-		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 0 for CoinBlock2D, 1000 for any other instance." values="" />
 	</object>
 	<object id="SplashPieceBlock">
 		<name>Splashing Star Bits ? Block</name>
@@ -26734,7 +26734,7 @@ A ? Block that spawns items when hit. SplashCoinBlock and TimerCoinBlock spawn C
 		<files />
 		<field id="0" type="int" name="Number of Items" notes="How many items will be spawned after hitting the block. Default is 8. Limit is 70 for SplashPieceBlock, Limit is 32 for SplashCoinBlock." values="" />
 		<field id="2" type="int" name="Shadow Calculation" notes="Specifies how to calculate the shadow." values="-1 = Calculate shadow once, 1 = Always calculate shadow" />
-		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 0 for CoinBlock2D, 1000 for any other instance." values="" />
 	</object>
 	<object id="SpotLightVolumeDraw">
 		<name>Fill Blue Matter Splatter Surface Controller [Broken]</name>
@@ -27418,7 +27418,7 @@ A spider enemy that hangs from a thread of webbing. When the player is nearby, i
 		<files />
 		<field id="0" type="float" name="Thread Length" notes="The length of its thread. Default is 300." values="" />
 		<field id="1" type="int" name="Swing Axis" notes="The axis that it swings along. If set to 2, it will swing along its own Z axis." values="-1 = Any axis, 2 = Z axis" />
-		<field id="2" type="int" name="Shadow Length" notes="Sets the shadow drop length. Default is -1 which causes it to use a spherical shadow instead." values="" />
+		<field id="2" type="int" name="Shadow Length" notes="Sets the shadow drop length. Default is 1000. -1 causes it to use a spherical shadow instead." values="" />
 	</object>
 	<object id="StrongBlock">
 		<name>Used Block</name>
@@ -27587,7 +27587,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="SunLightArea">
 		<name>Sunlight Area</name>
@@ -28348,7 +28348,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="TakoBarrelB">
 		<name>Small Octopus Barrel</name>
@@ -28951,7 +28951,7 @@ A basic object that can be destroyed through various means. However, the support
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="TeresaMansionLightA">
 		<name>Ghostly -- Large Swinging Light</name>
@@ -29523,7 +29523,7 @@ A ? Block that spawns items when hit. SplashCoinBlock and TimerCoinBlock spawn C
 		<files />
 		<field id="1" type="int" name="Hit Timer" notes="How long the player is able to hit the block consecutively. Default is 240." values="" />
 		<field id="2" type="int" name="Shadow Calculation" notes="Specifies how to calculate the shadow." values="-1 = Calculate shadow once, 1 = Always calculate shadow" />
-		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 0 for CoinBlock2D, 1000 for any other instance." values="" />
 	</object>
 	<object id="TimerGravityChangeDrillRoom">
 		<name>Flipsville -- Gravity-Changing Planet</name>
@@ -29565,7 +29565,7 @@ A ? Block that spawns items when hit. SplashCoinBlock and TimerCoinBlock spawn C
 		<files />
 		<field id="1" type="int" name="Hit Timer" notes="How long the player is able to hit the block consecutively. Default is 240." values="" />
 		<field id="2" type="int" name="Shadow Calculation" notes="Specifies how to calculate the shadow." values="-1 = Calculate shadow once, 1 = Always calculate shadow" />
-		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length." values="" />
+		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 0 for CoinBlock2D, 1000 for any other instance." values="" />
 	</object>
 	<object id="TimerSwitch">
 		<name>Timer Switch</name>
@@ -31993,7 +31993,7 @@ A rolling Chomp that moves along a set path.
 A spawner that creates rolling Chomps that move on a set path. The Chomps can be destroyed with the Rainbow power-up and explosions. Any non-Gold Chomps can be destroyed by Stretch Plants and Coconuts. With a properly configured Scenario entry, Gold Chomps will spawn a Power Star when defeated in SMG1, and in SMG2, when defeated by WanwanGoal. In SMG2, a KeySwitch can be linked to WanwanRollingMini that will appear when defeating it. If WanwanRollingMini enters WanwanGoal, this will crash the game.</notes>
 		<files />
 		<field id="0" type="float" name="Rolling Speed" notes="The rate at which it rolls. Default is 10." values="" />
-		<field id="1" type="int" name="Spawn Delay" notes="The delay in seconds between the spawns. If non-positive, only one instance will spawn. Default is -1." values="" />
+		<field id="1" type="int" name="Spawn Delay" notes="The delay in seconds between the spawns. If non-positive, only one instance will spawn." values="" />
 		<field id="3" type="int" name="Path Roll Time" notes="The time in frames that it rolls on the path before falling down. Default is 45." values="" />
 		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 1000." values="" />
 		<field id="5" type="bool" name="Decelerate When Attacked?" notes="If set, it will decelerate and accelerate again when it successfully damaged an object, such as the player." values="" />
@@ -32012,7 +32012,7 @@ A rolling golden Chomp that moves along a set path and spawns a Power Star when 
 A spawner that creates rolling Chomps that move on a set path. The Chomps can be destroyed with the Rainbow power-up and explosions. Any non-Gold Chomps can be destroyed by Stretch Plants and Coconuts. With a properly configured Scenario entry, Gold Chomps will spawn a Power Star when defeated in SMG1, and in SMG2, when defeated by WanwanGoal. In SMG2, a KeySwitch can be linked to WanwanRollingMini that will appear when defeating it. If WanwanRollingMini enters WanwanGoal, this will crash the game.</notes>
 		<files />
 		<field id="0" type="float" name="Rolling Speed" notes="The rate at which it rolls. Default is 10." values="" />
-		<field id="1" type="int" name="Spawn Delay" notes="The delay in seconds between the spawns. If non-positive, only one instance will spawn. Default is -1." values="" />
+		<field id="1" type="int" name="Spawn Delay" notes="The delay in seconds between the spawns. If non-positive, only one instance will spawn." values="" />
 		<field id="3" type="int" name="Path Roll Time" notes="The time in frames that it rolls on the path before falling down. Default is 45." values="" />
 		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 1000." values="" />
 		<field id="5" type="bool" name="Decelerate When Attacked?" notes="If set, it will decelerate and accelerate again when it successfully damaged an object, such as the player." values="" />
@@ -32030,7 +32030,7 @@ A small rolling Chomp that moves along a set path.
 A spawner that creates rolling Chomps that move on a set path. The Chomps can be destroyed with the Rainbow power-up and explosions. Any non-Gold Chomps can be destroyed by Stretch Plants and Coconuts. With a properly configured Scenario entry, Gold Chomps will spawn a Power Star when defeated in SMG1, and in SMG2, when defeated by WanwanGoal. In SMG2, a KeySwitch can be linked to WanwanRollingMini that will appear when defeating it. If WanwanRollingMini enters WanwanGoal, this will crash the game.</notes>
 		<files />
 		<field id="0" type="float" name="Rolling Speed" notes="The rate at which it rolls. Default is 10." values="" />
-		<field id="1" type="int" name="Spawn Delay" notes="The delay in seconds between the spawns. If non-positive, only one instance will spawn. Default is -1." values="" />
+		<field id="1" type="int" name="Spawn Delay" notes="The delay in seconds between the spawns. If non-positive, only one instance will spawn." values="" />
 		<field id="3" type="int" name="Path Roll Time" notes="The time in frames that it rolls on the path before falling down. Default is 45." values="" />
 		<field id="4" type="float" name="Shadow Length" notes="Sets the shadow drop length. Default is 1000." values="" />
 		<field id="5" type="bool" name="Decelerate When Attacked?" notes="If set, it will decelerate and accelerate again when it successfully damaged an object, such as the player." values="" />
@@ -32541,8 +32541,8 @@ This object shoots bubbles that the player can ride to get to other places. But 
 A blue cannon that periodically shoots bubbles that trap the player inside upon contact, unless the player is riding Yoshi or in Rainbow form. It cannot be destroyed through any means. The cannon can be set to rotate towards the player.</notes>
 		<files />
 		<field id="0" type="float" name="Cannon Rotation" notes="The rotation of the cannon in degrees. Default is 0." values="" />
-		<field id="1" type="int" name="Wait Time" notes="The time in frames before it starts shooting again. Default is 300." values="" />
-		<field id="2" type="float" name="Bubble Speed" notes="The movement speed of an individual bubble. Default is 30." values="" />
+		<field id="1" type="int" name="Wait Time" notes="The time in frames before it starts shooting again. Default is 300, and any value below -1 will cause the object to never shoot." values="" />
+		<field id="2" type="float" name="Bubble Speed" notes="The movement speed of an individual bubble. Default is 30, and any value below -1 will cause the bubbles to shoot from the back of the cannon." values="" />
 		<field id="3" type="int" name="Shot Type" notes="Specifies how the object shoots bubbles and whether they are affected by gravity or not. Default corresponds to setting it to 0." values="0 = Bubbles affected by gravity, 1 = Bubbles not affected by gravity, 3 = Rotate towards the player" />
 		<field id="7" type="bool" name="Disable Popping?" notes="If set, the player can't pop the bubble by themself." values="" />
 	</object>
@@ -32557,7 +32557,7 @@ A massive stream of water the player can ride to be transported. Used in Sea Sli
 -- CLASS NOTES --
 A massive stream of water the player can ride to be transported. Initially, the stream won't be there as it needs to be spawned and formed through a cutscene. After reaching the stream's end, the player will jump out of the stream. Then, the stream disappears completely, though it can be respawned by executing the cutscene again.</notes>
 		<files />
-		<field id="0" type="int" name="Useless" notes="Read but never used for anything. Default is -1." values="" />
+		<field id="0" type="int" name="Useless" notes="Read but never used for anything." values="" />
 		<field id="1" type="float" name="Radius" notes="The stream's radius. Default is 500." values="" />
 	</object>
 	<object id="WaterRoadCavePlanet">
@@ -33610,7 +33610,7 @@ A basic object that can be destroyed through various means. Unlike other variant
 		<field id="4" type="int" name="Riddle SFX Type" notes="Specifies what sound effect to play after destroying the object. Although the game reads this value, the jingle functionality has been removed in SMG2." values="-1 = No special sound effect, 1 = SE_SY_READ_RIDDLE_S" />
 		<field id="5" type="int" name="Cutscene Breaking Delay" notes="The time in frames that has to elapse before the object gets destroyed when its cutscene is playing. Default is 60." values="" />
 		<field id="6" type="int" name="Star Bit Count" notes="The number of Star Bits to be spawned when destroyed. Default is 0. Limit is 70." values="" />
-		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is -1." values="" />
+		<field id="7" type="int" name="SW_DEAD Activation Delay" notes="The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate." values="" />
 	</object>
 	<object id="ZeroGravityBox">
 		<name>Zero Gravity [Box Range]</name>

@@ -52,7 +52,7 @@
             "Type": "Float",
             "Games": 3,
             "Needed": false,
-            "Description": "Sets the shadow drop length.",
+            "Description": "Sets the shadow drop length. Default is 0 for CoinBlock2D, 1000 for any other instance.",
             "Values": [],
             "Exclusives": []
         },

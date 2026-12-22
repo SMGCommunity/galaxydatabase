@@ -10,7 +10,7 @@
             "Type": "Float",
             "Games": 3,
             "Needed": false,
-            "Description": "Sets the rotation's speed.",
+            "Description": "How fast the object rotates. Negative values result in clockwise rotation. Default is 50.",
             "Values": [],
             "Exclusives": []
         },
@@ -19,7 +19,7 @@
             "Type": "Float",
             "Games": 3,
             "Needed": false,
-            "Description": "Sets the shadow drop length.",
+            "Description": "Sets the shadow drop length. Default is 1000.",
             "Values": [],
             "Exclusives": []
         },

@@ -10,7 +10,7 @@
             "Type": "Integer",
             "Games": 1,
             "Needed": false,
-            "Description": "Read but never used for anything. Default is -1.",
+            "Description": "Read but never used for anything.",
             "Values": [],
             "Exclusives": []
         },

@@ -19,7 +19,7 @@
             "Type": "Integer",
             "Games": 3,
             "Needed": false,
-            "Description": "The time in frames before it starts shooting again. Default is 300.",
+            "Description": "The time in frames before it starts shooting again. Default is 300, and any value below -1 will cause the object to never shoot.",
             "Values": [],
             "Exclusives": []
         },
@@ -28,7 +28,7 @@
             "Type": "Float",
             "Games": 3,
             "Needed": false,
-            "Description": "The movement speed of an individual fireball. Default is 30.",
+            "Description": "The movement speed of an individual fireball. Default is 30, and any value below -1 will cause the fireballs to shoot from the back of the cannon.",
             "Values": [],
             "Exclusives": []
         },

@@ -23,8 +23,8 @@
 			<table width="100%">
 				<colgroup><col width=6%><col width=4%><col width=5%><col width=5%><col width=50%><col width=30%></colgroup>
 				<tr><th>Name</th><th>Type</th><th>Games</th><th>Required?</th><th>Description</th><th>Values</th></tr>
-				<tr><td>Obj_arg0</td><td>Float</td><td>Both</td><td>False</td><td><p><b>Rotation Speed</b>: Sets the rotation's speed.</p></td><td><ul></ul></td></tr>
-				<tr><td>Obj_arg7</td><td>Float</td><td>Both</td><td>False</td><td><p><b>Shadow Length</b>: Sets the shadow drop length.</p></td><td><ul></ul></td></tr>
+				<tr><td>Obj_arg0</td><td>Float</td><td>Both</td><td>False</td><td><p><b>Rotation Speed</b>: How fast the object rotates. Negative values result in clockwise rotation. Default is 50.</p></td><td><ul></ul></td></tr>
+				<tr><td>Obj_arg7</td><td>Float</td><td>Both</td><td>False</td><td><p><b>Shadow Length</b>: Sets the shadow drop length. Default is 1000.</p></td><td><ul></ul></td></tr>
 				<tr><td>Path_arg0</td><td>Integer</td><td>Both</td><td>False</td><td><p><b>Pose Type</b>: The object's pose while moving on the path.</p></td><td><ul><li>-1: Retains initial rotation</li><li>1: Rotation affected by normal gravity (front is rough path direction, up is negated gravity)</li><li>2: Rotation affected by normal gravity (front is path direction, up is rough negated gravity)</li><li>3: Rotation affected by shadow gravity (front is rough path direction, up is negated gravity)</li></ul></td></tr>
 				<tr><td>Path_arg2</td><td>Integer</td><td>Both</td><td>False</td><td><p><b>Indicator Dots Type</b>: Specifies whether the orange indicator dots should be used and how they are displayed.</p></td><td><ul><li>-1: Don't use indicator dots</li><li>1: Draw dots on path</li><li>2: Draw dots but disappear one by one when passed by</li><li>3: Use bigger dots for path points</li></ul></td></tr>
 				<tr><td>Path_arg4</td><td>Integer</td><td>Both</td><td>False</td><td><p><b>Initial Position Type</b>: The object's initial position.</p></td><td><ul><li>-1: Start at nearest position on path</li><li>1: Start at nearest path point</li><li>2: Start at first path point</li></ul></td></tr>

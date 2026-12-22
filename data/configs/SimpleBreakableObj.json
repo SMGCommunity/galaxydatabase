@@ -103,7 +103,7 @@
             "Type": "Integer",
             "Games": 3,
             "Needed": false,
-            "Description": "The time in frames that has to elapse before SW_DEAD gets activated. Default is -1.",
+            "Description": "The time in frames that has to elapse before SW_DEAD gets activated. Default is 0, and any value below -1 will cause SW_DEAD to never activate.",
             "Values": [],
             "Exclusives": []
         },

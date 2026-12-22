@@ -10,7 +10,7 @@
             "Type": "Integer",
             "Games": 3,
             "Needed": false,
-            "Description": "Specifies the rotation when hit.",
+            "Description": "Specifies the rotation when hit. Values outside of -1 to 3 inclusive result in the switch becoming unusable.",
             "Values": [
                 {
                     "Value": "-1",
@@ -49,7 +49,7 @@
             "Type": "Integer",
             "Games": 3,
             "Needed": false,
-            "Description": "Sets the shadow drop length.",
+            "Description": "Sets the shadow drop length. Default is 1000.",
             "Values": [],
             "Exclusives": []
         },

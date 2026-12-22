@@ -10,7 +10,7 @@
             "Type": "Integer",
             "Games": 2,
             "Needed": false,
-            "Description": "Specifies the timer during which the Coins will be visible. Coins will appear indefinitely if set to -1. Default is -1.",
+            "Description": "Specifies the timer during which the Coins will be visible. Coins will appear indefinitely if set to a negative number.",
             "Values": [],
             "Exclusives": []
         },

@@ -10,7 +10,7 @@
             "Type": "Float",
             "Games": 3,
             "Needed": false,
-            "Description": "The force to push the player forwards when exiting the pipe. Default 5.",
+            "Description": "The force to push the player forwards when exiting the pipe. Default is 5.",
             "Values": [],
             "Exclusives": []
         },
@@ -19,7 +19,7 @@
             "Type": "Float",
             "Games": 3,
             "Needed": false,
-            "Description": "The force to push the player upwards when exiting the pipe. Default 25.",
+            "Description": "The force to push the player upwards when exiting the pipe. Default is 25.",
             "Values": [],
             "Exclusives": []
         },
@@ -74,7 +74,7 @@
             "Description": "Column ID in StageBgmInfo to change once the pipe is left.",
             "Values": [
                 {
-                    "Value": "0:",
+                    "Value": "0",
                     "Notes": "Use music for current scenario from ScenarioBgmInfo."
                 }
             ],
