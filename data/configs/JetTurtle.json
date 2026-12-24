@@ -10,7 +10,7 @@
             "Type": "Integer",
             "Games": 3,
             "Needed": false,
-            "Description": "The Koopa Shell variant to be created. Each kind has a slightly different function.",
+            "Description": "The Koopa Shell variant to be created. Red shells make the player move faster underwater, and non-green shells home in on compatible objects.",
             "Values": [
                 {
                     "Value": "-1",
@@ -23,6 +23,10 @@
                 {
                     "Value": "2",
                     "Notes": "Gold (homing)"
+                },
+                {
+                    "Value": "3",
+                    "Notes": "Invisible (homing)"
                 }
             ],
             "Exclusives": []

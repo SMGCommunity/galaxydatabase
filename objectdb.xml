@@ -1,4 +1,4 @@
-<database timestamp="1797901324">
+<database timestamp="1798139361">
 	<categories>
 		<category id="0">Stage Parts</category>
 		<category id="1">Level Features</category>
@@ -13995,7 +13995,7 @@ A Koopa shell; can be carried around, thrown and ridden underwater.
 -- CLASS NOTES --
 A Koopa Shell that can be carried by the player. It can be used to open specific treasure chests or damage and destroy various objects. The player can ride it underwater to move faster.</notes>
 		<files />
-		<field id="0" type="int" name="Shell Type" notes="The Koopa Shell variant to be created. Each kind has a slightly different function." values="-1 = Green (slower), 1 = Red (faster &amp; homing), 2 = Gold (homing)" />
+		<field id="0" type="int" name="Shell Type" notes="The Koopa Shell variant to be created. Red shells make the player move faster underwater, and non-green shells home in on compatible objects." values="-1 = Green (slower), 1 = Red (faster &amp; homing), 2 = Gold (homing), 3 = Invisible (homing)" />
 		<field id="1" type="int" name="Useless" notes="Read but never used for anything." values="" />
 		<field id="2" type="int" name="Respawn Type" notes="Specifies whether it respawns after destroying it or not." values="-1 = Respawns, 1 = Doesn't respawn" />
 		<field id="3" type="int" name="Appearance Type" notes="Specifies how the object appears when it respawns." values="-1 = Flashing, 1 = Light beam" />
