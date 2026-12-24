@@ -52,7 +52,23 @@
                 },
                 {
                     "Value": "128",
-                    "Notes": "Appear with smoke"
+                    "Notes": "Default with smoke"
+                },
+                {
+                    "Value": "129",
+                    "Notes": "On ground after 1 second with smoke"
+                },
+                {
+                    "Value": "130",
+                    "Notes": "Thrown out with smoke"
+                },
+                {
+                    "Value": "131",
+                    "Notes": "Thrown out from ? Block with smoke"
+                },
+                {
+                    "Value": "132",
+                    "Notes": "On ground immediately with smoke (SMG2 only)"
                 }
             ],
             "Exclusives": []
@@ -62,7 +78,7 @@
             "Type": "Integer",
             "Games": 3,
             "Needed": false,
-            "Description": "How it escapes after appearing. Requires Obj_arg1 set to 1,2, 3 or 4.",
+            "Description": "How it escapes after appearing. If Obj_arg1 is set to 2 or 3, the object will escape slightly faster.",
             "Values": [
                 {
                     "Value": "-1",
